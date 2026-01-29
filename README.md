@@ -106,6 +106,7 @@ Repository → Settings → Webhooks → Add Webhook
 
 Payload URL:
 https://<cloudflare-url>/webhook
+
 #example: https://accommodation-richards-bubble-correlation.trycloudflare.com/webhook
 
 Content Type:
